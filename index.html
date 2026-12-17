@@ -60,6 +60,19 @@ footer h2 span{color:var(--roxo)}
 footer p{color:var(--mute);margin:16px 0 26px}
 .ray{display:none}
 @media(max-width:860px){.grid,.how{grid-template-columns:1fr}.nums{grid-template-columns:repeat(3,1fr)}.card h3{font-size:44px}}
+
+/* layout editorial */
+.grid{grid-template-columns:1fr !important;gap:34px}
+.card{display:grid !important;grid-template-columns:44% 1fr;padding:0 !important;gap:0 !important;flex-direction:initial}
+.card:nth-child(even) .foto{order:2}
+.foto{margin:0 !important;height:auto !important;min-height:100%;aspect-ratio:4/5}
+.foto img{object-position:center top !important}
+.foto:after{background:linear-gradient(to bottom,transparent 75%,rgba(11,10,18,.35)) !important}
+.info{padding:44px 46px;display:flex;flex-direction:column;gap:18px;justify-content:center}
+.info h3{font-size:68px}
+.excl{position:absolute;top:16px;left:16px;z-index:1;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.92);color:var(--roxo);padding:6px 10px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.card .links{margin-top:6px}
+@media(max-width:860px){.card{grid-template-columns:1fr}.card:nth-child(even) .foto{order:0}.info{padding:28px}.info h3{font-size:48px}}
 </style>
 </head>
 <body>
@@ -81,7 +94,8 @@ footer p{color:var(--mute);margin:16px 0 26px}
   <h2>Escolha a folia</h2>
   <div class="grid">
    <article class="card lud" data-ig="https://www.instagram.com/bastosludmilaa/" role="link" tabindex="0" aria-label="Abrir o Instagram de Ludmila Bastos">
-    <div class="foto"><img src="img/lud.jpg" alt="Ludmila Bastos" loading="lazy"><span class="ig">@bastosludmilaa ↗</span></div>
+    <div class="foto"><img src="img/lud.jpg" alt="Ludmila Bastos" loading="lazy"><span class="ig">@bastosludmilaa ↗</span><span class="excl">✦ Creator exclusivo Brava</span></div>
+    <div class="info">
     <div class="tag">MODA · BELEZA · LIFESTYLE</div>
     <h3>Ludmila<br>Bastos</h3>
     <p>Soteropolitana, vive o Carnaval baiano por dentro: circuitos, trios e rua. No Rio, leva o mesmo olhar de moda e beleza para blocos, camarotes e Sapucaí.</p>
@@ -96,10 +110,12 @@ footer p{color:var(--mute);margin:16px 0 26px}
      <a class="btn fill" href="https://carnavaldalud.agbrava.com" target="_blank">Projeto completo ↗</a>
      <a class="btn" href="https://camarotesdalud.agbrava.com" target="_blank">Versão camarotes ↗</a>
     </div>
+    </div>
    </article>
 
    <article class="card vas" data-ig="https://www.instagram.com/vascon_on/" role="link" tabindex="0" aria-label="Abrir o Instagram de Vascon">
-    <div class="foto"><img src="img/vascon.jpg" alt="Vascon" loading="lazy"><span class="ig">@vascon_on ↗</span></div>
+    <div class="foto"><img src="img/vascon.jpg" alt="Vascon" loading="lazy"><span class="ig">@vascon_on ↗</span><span class="excl">✦ Creator exclusivo Brava</span></div>
+    <div class="info">
     <div class="tag">HUMOR · CULTURA DE RUA · IDIOMAS</div>
     <h3>Vascon</h3>
     <p>O creator que vive a festa por dentro e fala com o gringo. Blocos, camarotes e o <b>Guia do Gringo</b>: série bilíngue sobre como curtir, se locomover e pagar no Carnaval.</p>
@@ -113,9 +129,11 @@ footer p{color:var(--mute);margin:16px 0 26px}
     <div class="links">
      <a class="btn fill" href="https://carnavaldovascon.agbrava.com" target="_blank">Projeto completo ↗</a>
     </div>
+    </div>
    </article>
    <article class="card fab" data-ig="https://www.instagram.com/fabiigalvao/" role="link" tabindex="0" aria-label="Abrir o Instagram de Fabi Galvão">
-    <div class="foto"><img src="img/fabi.jpg" alt="Fabi Galvão" loading="lazy"><span class="ig">@fabiigalvao ↗</span></div>
+    <div class="foto"><img src="img/fabi.jpg" alt="Fabi Galvão" loading="lazy"><span class="ig">@fabiigalvao ↗</span><span class="excl">✦ Creator exclusivo Brava</span></div>
+    <div class="info">
     <div class="tag">BELEZA · WELLNESS · EXPERIÊNCIAS · SP</div>
     <h3>Fabi<br>Galvão</h3>
     <p>Creator, jornalista e artista. Estética premium com cara de vida real e acesso às grandes experiências: leva a marca para camarotes, desfiles e bastidores do Carnaval paulistano.</p>
@@ -129,10 +147,12 @@ footer p{color:var(--mute);margin:16px 0 26px}
     <div class="links">
      <a class="btn fill" href="https://fabigalvao.agbrava.com" target="_blank">Mídia kit ↗</a>
     </div>
+    </div>
    </article>
 
    <article class="card gui" data-ig="https://www.instagram.com/guiacchetto/" role="link" tabindex="0" aria-label="Abrir o Instagram de Gui Giacchetto">
-    <div class="foto"><img src="img/gui.jpg" alt="Gui Giacchetto" loading="lazy"><span class="ig">@guiacchetto ↗</span></div>
+    <div class="foto"><img src="img/gui.jpg" alt="Gui Giacchetto" loading="lazy"><span class="ig">@guiacchetto ↗</span><span class="excl">✦ Creator exclusivo Brava</span></div>
+    <div class="info">
     <div class="tag">CONFEITARIA CRIATIVA · ENTRETENIMENTO · SP</div>
     <h3>Gui<br>Giacchetto</h3>
     <p>Confeitaria criativa que vira entretenimento. No Carnaval, a folia vira doce: desafios, doces temáticos e receitas de esquenta que fazem milhões assistirem até o fim.</p>
@@ -145,6 +165,7 @@ footer p{color:var(--mute);margin:16px 0 26px}
     <div class="fonte">Fonte: mídia kit 2026 do Gui Giacchetto</div>
     <div class="links">
      <a class="btn fill" href="https://guiacchetto.agbrava.com" target="_blank">Mídia kit ↗</a>
+    </div>
     </div>
    </article>
   </div>
